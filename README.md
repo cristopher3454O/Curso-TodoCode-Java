@@ -15,7 +15,8 @@ Repositorio de práctica y bitácora de estudio del curso de Java impartido por 
 <summary><b>Índice Curso TodoCode de Java</b></summary>
 
 - [1. Introducción a la Programación Orientada a Objetos (POO)](#1-introducción-a-la-programación-orientada-a-objetos-poo)
-
+- [2. Clases y Objetos](#2-clases-y-objetos)
+- [3. Métodos en Java](#3-métodos-en-java)
 ---
 </details>
 
@@ -35,4 +36,61 @@ Un paradigma es el modelo, patrón o ejemplo que se sigue en determinada situaci
 - **Encapsulamiento:** Ocultar y proteger los datos internos de una clase controlando cómo se accede o modifica su estado.
 - **Polimorfismo:** Capacidad de que distintas clases o métodos respondan de forma adaptada a un mismo mensaje o interfaz.
 - **Herencia:** Mecanismo para reutilizar y extender atributos y comportamientos de una clase base hacia clases derivadas.
-- **UML (Lenguaje Unificado de Modelado):** Notación estándar para diseñar y representar visualmente clases, relaciones y comportamientos antes o durante la implementación.[cite: 1]
+- **UML (Lenguaje Unificado de Modelado):** Notación estándar para diseñar y representar visualmente clases, relaciones y comportamientos antes o durante la implementación.
+
+---
+
+## 2. Clases y Objetos
+
+### ¿Qué es una clase?
+Una clase es una plantilla o molde que permite construir objetos (por ejemplo, una clase `Auto` funciona como el plano para crear uno o varios autos).
+- Representan "entidades" del mundo real.
+- Poseen atributos y métodos.
+- No se utilizan directamente como tal, sino mediante instancias u objetos.
+- Ejemplos comunes: `Auto`, `Persona`, `Departamento`, `Alumno`.
+
+### Ejemplo de código: clase `Alumno`
+```java
+public class Alumno {
+    int id;
+    String nombre;
+    String apellido;
+}
+```
+
+---
+
+## 3. Métodos en Java
+
+Los métodos (u operaciones) representan las acciones que un objeto puede realizar y definen su comportamiento dentro del sistema.
+
+1. **Definición:** Son bloques de código o acciones contenidas dentro de una clase que definen el comportamiento de sus objetos.
+2. **Identificación:** Dentro del análisis de un sistema, suelen identificarse como verbos (por ejemplo: calcular, guardar, mostrar, acelerar).
+3. **Terminología:** Desde la perspectiva del diseño y la programación orientada a objetos (POO), estas operaciones se denominan formalmente métodos.
+4. **Entradas y salidas:** De forma opcional, pueden recibir datos de entrada llamados parámetros (o argumentos al invocarlos) y devolver un resultado llamado valor de retorno.
+5. **Clasificación según su retorno:**
+    - **Procedimientos (métodos `void`):** Ejecutan una serie de instrucciones, pero no retornan ningún valor.
+    - **Funciones (métodos con tipo de dato):** Ejecutan una lógica y retornan un valor específico (por ejemplo, `int`, `String`, `boolean`, etc.)[cite: 4].
+
+### Código (`Alumno`)
+```java
+public class Alumno {
+    int id;
+    String nombre;
+    String apellido;
+
+    public void mostrarNombre() {
+        System.out.println("Hola, soy un alumno y se decir mi nombre");
+    }
+
+    public void saberAprobado(double calificacion) {
+        if (calificacion >= 6) {
+            System.out.println("Aprobé la materia");
+        } else {
+            System.out.println("Uyy, no aprobaste");
+        }
+    }
+}
+```
+
+
