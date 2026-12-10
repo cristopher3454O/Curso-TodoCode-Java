@@ -30,4 +30,5 @@ bin/
 .DS_Store
 
 ### eliminar Carpeta de configuracion idea ###
-./.idea/.idea/
+
+.idea/
