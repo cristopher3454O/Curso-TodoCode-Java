@@ -9,4 +9,4 @@ Repositorio de práctica y bitácora de estudio del curso de Java impartido por 
 
 ## Estructura del repositorio
 - `README.md`: Apuntes conceptuales, definiciones clave y seguimiento de progreso.
-- `src/`: Código fuente de los ejercicios organizados por tema o módulo.
+- `src`: Código fuente de los ejercicios organizados por tema o módulo.
