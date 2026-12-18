@@ -96,7 +96,44 @@ public class Alumno {
 
 ---
 
----
+## 4. Objetos, Constructores y `this`
+
+### Objetos
+Un objeto es una instancia de una clase y la representación de un objeto que generalmente existe en la vida real.
+- Posee un estado de acuerdo a sus atributos.
+- Posee un comportamiento (realiza operaciones de acuerdo a sus métodos).
+
+### Constructores
+Son funciones especiales que contienen las clases para permitir la creación de objetos.
+- Pueden recibir datos o parámetros, o no recibirlos (constructor vacío).
+- Se llaman siempre igual que la clase.
+- No retornan ningún valor (ni siquiera `void`).
+- Generalmente se usan dos tipos de constructores: constructor vacío y constructor con todos los parámetros.
+
+### Palabra reservada `this`
+Es una referencia al objeto actual (a sí mismo) dentro de la clase.
+- Sirve principalmente para diferenciar los atributos de la clase de los parámetros que llegan en un constructor o método cuando ambos tienen el mismo nombre (por ejemplo: `this.nombre = nombre;`).
+- También permite invocar otros constructores o métodos dentro de la misma clase[cite: 5].
+
+### Código de Ejemplo: (`POO` y constructores de `Alumno`)
+```java
+public class POO {
+    static void main() {
+        Alumno alumno1 = new Alumno();
+        Alumno alumno2 = new Alumno(5, "Cristopher", "Breceda");
+        
+    }
+}
+
+    public Alumno(){
+    }
+    public Alumno(int id, String nombre, String apellido){
+        this.id = id;
+        this.nombre = nombre;
+        this.apellido = apellido;
+    }
+
+```
 
 ## 5. Getters y Setters (Encapsulamiento)
 
@@ -131,3 +168,4 @@ public void setId(int id) {
     this.id = id;
 }
 ```
+
