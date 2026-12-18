@@ -96,41 +96,38 @@ public class Alumno {
 
 ---
 
-## 4. Objetos, Constructores y `this`
+---
 
-### Objetos
-Un objeto es una instancia de una clase y la representación de un objeto que generalmente existe en la vida real.
-- Posee un estado de acuerdo a sus atributos.
-- Posee un comportamiento (realiza operaciones de acuerdo a sus métodos).
+## 5. Getters y Setters (Encapsulamiento)
 
-### Constructores
-Son funciones especiales que contienen las clases para permitir la creación de objetos.
-- Pueden recibir datos o parámetros, o no recibirlos (constructor vacío).
-- Se llaman siempre igual que la clase.
-- No retornan ningún valor (ni siquiera `void`).
-- Generalmente se usan dos tipos de constructores: constructor vacío y constructor con todos los parámetros.
+Los **getters** son métodos de acceso que permiten consultar el valor de un atributo sin modificarlo, mientras que los **setters** son métodos modificadores que permiten asignar o actualizar su valor.
 
-### Palabra reservada `this`
-Es una referencia al objeto actual (a sí mismo) dentro de la clase.
-- Sirve principalmente para diferenciar los atributos de la clase de los parámetros que llegan en un constructor o método cuando ambos tienen el mismo nombre (por ejemplo: `this.nombre = nombre;`).
-- También permite invocar otros constructores o métodos dentro de la misma clase[cite: 5].
+- **Get:** obtener o consultar el valor de un atributo.
+- **Set:** asignar o modificar el valor de un atributo.
+- Por convención, cada atributo (`int`, `String`, `double`, etc.) suele tener su propio getter y su propio setter.
+- **Encapsulamiento:** Permite proteger el estado interno del objeto y controlar su lectura o modificación mediante métodos públicos, facilitando agregar validaciones en los setters más adelante.
 
-### Código de Ejemplo: (`POO` y constructores de `Alumno`)
+### Sintaxis mínima de referencia
+
 ```java
-public class POO {
-    static void main() {
-        Alumno alumno1 = new Alumno();
-        Alumno alumno2 = new Alumno(5, "Cristopher", "Breceda");
-        
-    }
+public int getId() {
+    return id;
 }
 
-    public Alumno(){
-    }
-    public Alumno(int id, String nombre, String apellido){
-        this.id = id;
-        this.nombre = nombre;
-        this.apellido = apellido;
-    }
+public void setId(int id) {
+    this.id = id;
+}
+```
 
+### Palabra reservada `this`
 
+`this` es una referencia al objeto actual (la instancia concreta sobre la que se está ejecutando un constructor o método).
+
+- **Resolver ambigüedad de nombres:** Permite distinguir un atributo de instancia de un parámetro o variable local que comparten el mismo nombre (`this.id = id;`).
+- **Acceso a miembros de la instancia:** Hace explícito que se está leyendo o modificando un atributo o invocando un método del objeto actual.
+
+```java
+public void setId(int id) {
+    this.id = id;
+}
+```
